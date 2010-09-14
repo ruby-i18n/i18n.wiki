@@ -1,3 +1,9 @@
-This is a forked repository. Have a look at 
-        "matta's i18n wiki":/matta/i18n/wikis 
-        for more information.
+h1. Ruby i18n gem wiki
+
+Documentation of the following features of i18n gem
+
+* extensible I18n [[Backend]]
+* localized [[Pluralizations]]
+* Locale [[Fallbacks]]
+* [[Gettext]] support
+* Translation [[Caching]]
