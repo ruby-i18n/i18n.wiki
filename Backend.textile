@@ -17,4 +17,4 @@ end
 
 bc. I18n::Backend::Simple.send(:include, I18n::Backend::Transformers)
 
-I have no clue what your Transformers module could do exactly but that’s the point about extensible libraries, isn’t it? In any case this is simply the pattern that the new, experimental [[Pluralization]], [[Fallbacks]], [[Gettext]] and [[Cache]] modules use that I wanted to talk about :)
+I have no clue what your Transformers module could do exactly but that’s the point about extensible libraries, isn’t it? In any case this is simply the pattern that the new, experimental [[Pluralizations]], [[Fallbacks]], [[Gettext]] and [[Cache]] modules use that I wanted to talk about :)
