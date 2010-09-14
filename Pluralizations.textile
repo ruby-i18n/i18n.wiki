@@ -4,9 +4,10 @@ Out-of-the-box pluralization for locales other than :en has been recurring reque
 
 I’ve thus added a Pluralization module that was largely inspired by Yaroslav’s work. It can be included to the Simple backend (or other compatible backend implementations) and will do the following things:
 
-overwrite the existing pluralize method
-try to find a pluralizer shipped with your translation data and if so use it
-call super otherwise and use the default behaviour
+* overwrite the existing pluralize method
+* try to find a pluralizer shipped with your translation data and if so use it
+* call super otherwise and use the default behaviour
+
 One can ship pluralizers (i.e. lambdas that implement locale specific pluralization algorithms) as part of any Ruby translation file anywhere in the I18n.load_path. The implementation expects to find them with the key :pluralize in a (newly invented) translation metadata namespace :i18n. E.g. you could store an Farsi (Persian) pluralizer like this:
 
 bc. # in locales/fa.rb
