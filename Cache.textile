@@ -1,0 +1,20 @@
+Right from the beginning people benchmarked the I18n gem implementation and compared their numbers against native Hash lookups or other, less rich implementations of similar APIs. Also, thedarkone has experimented with a Fast backend that implements some significant optimizations.
+
+For the I18n gem itself we’ve refrained from overly extensive “early optimizations” and only applied some tweeks that made the implementation cheaper in obvious ways. This rather conservative approach actually paid out: the clean and readable implementation made the Simple backend refactorings and extensions (like those discussed here) almost trivial.
+
+On the other hand, even though calls to I18n don’t actually add that much load to an application sparing resources obviously is an important concern.
+
+The probably both most effective and least intrusive way of doing that is simply caching all calls to the backend. Again you can include the Cache layer by simply including the module:
+
+bc. require "i18n/backend/cache" 
+I18n::Backend::Simple.send(:include, I18n::Backend::Cache)
+
+As we do not provide any particular cache implementation though you also have to set your cache to the I18n backend. The cache layer assumes that you use a cache implementation compatible to ActiveSupport::Cache. If you’re using this in the context of Rails this is a matter of one line:
+
+bc. I18n.cache_store = ActiveSupport::Cache.lookup_store(:memory_store)
+
+Obviously this pluggable approach again allows you to pick whatever cache is most appropriate for your setup. For example ActiveSupport out of the box ships with compatible implementations for plain memory, drb demon and compressed, synchronized and plain memcached storage – wow. These options should be sufficient for 99% of all Rails apps.
+
+Whatever cache implementation you use the I18n backend cache layer will simply cache results from calls to translate (and will do the right thing with MissingTranslationData exceptions raised in your backend).
+
+For that it relies on the assumption that calls to the backend are idempotent: “A unary operation is called idempotent if, whenever it is applied twice to any value, it gives the same result as if it were applied once.”. I18n’s library design does not garantuee that by itself but in all practical cases will behave this way unless your doing really weird things with it. Basically, make sure you only pass objects to the translate method that respond to the hash method correctly. If you use custom lambda translation data make sure they always return the same values when passed the same arguments.
