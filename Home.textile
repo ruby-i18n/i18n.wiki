@@ -6,6 +6,6 @@ Documentation of the following features of i18n gem (most based on "Sven's blog 
 * localized [[Pluralizations]]
 * Locale [[Fallbacks]]
 * [[Gettext]] support
-* Translation [[Caching]]
+* Translation [[Cache]]
 
 Feel free to extend the wiki with stuff you know and have found while hacking using this gem.
