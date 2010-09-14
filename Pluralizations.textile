@@ -11,11 +11,11 @@ I’ve thus added a Pluralization module that was largely inspired by Yaroslav�
 One can ship pluralizers (i.e. lambdas that implement locale specific pluralization algorithms) as part of any Ruby translation file anywhere in the I18n.load_path. The implementation expects to find them with the key :pluralize in a (newly invented) translation metadata namespace :i18n. E.g. you could store an Farsi (Persian) pluralizer like this:
 
 bc. # in locales/fa.rb
-  { :fa  => { :i18n => { :pluralize => lambda { |n| :other } } } }
+{ :fa  => { :i18n => { :pluralize => lambda { |n| :other } } } }
 
 And include the Pluralization module like this:
 
 bc. require "i18n/backend/pluralization" 
-  I18n::Backend::Simple.send(:include, I18n::Backend::Pluralization)
+I18n::Backend::Simple.send(:include, I18n::Backend::Pluralization)
 
 We still have to figure out how to actually ship a bunch of default pluralizers best, but you can find a complete list of CLDR’s language plural rules compiled to Ruby here (part of ours test suite).
