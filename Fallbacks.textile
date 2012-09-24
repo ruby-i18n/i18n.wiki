@@ -35,6 +35,10 @@ And similarly for a Proc:
 bc. I18n.translate(:foo, :locale => :de, :default => Proc.new {'Default Foo'})         # => 'Foo in :en'
 I18n.translate(:missing_foo, :locale => :de, :default => Proc.new {'Default Foo'}) # => 'Default Foo'
 
+You can skip the fallback and return the default by passing in an empty fallback array
+
+bc. I18n.translate(:foo, :locale => :de, :default => 'Default Foo', :fallback => [])   # => 'Default Foo'
+
 h2. Custom Fallback Rules
 
 You can add custom fallback rules to the I18n.fallbacks instance like this:
