@@ -52,11 +52,19 @@ puts _("bye", :locale => "pt") # tchau
 
 For more info see [`I18n::Gettext::Helpers`'s docs](http://www.rubydoc.info/gems/i18n/I18n/Gettext/Helpers).
 
+Using `I18n.t` with gettext is not recommended. Doing so will cause problems if your translation string contains a period `"."`:
 
-Using `I18n::Gettext::Helpers` is optional. `I18n.t` will work too, but be cognizant of [this].(https://github.com/svenfuchs/i18n/issues/318).
 ```ruby
-# Setup backends, etc...
-puts I18n.t("time for bed!") # nana nenê!
+require "i18n"
+
+include I18n::Gettext::Helpers
+
+# Pretend we loaded a PO file
+I18n.backend.store_translations(:pt, "See you soon." => "Até breve.")
+I18n.locale = :pt
+
+puts I18n.t "See you soon." # translation missing: pt.See you soon
+puts _("See you soon.")     # Até breve.
 ```
 
 
