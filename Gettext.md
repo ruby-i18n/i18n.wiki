@@ -34,6 +34,8 @@ Also checkout [Wikipedia's gettext page](https://en.wikipedia.org/wiki/Gettext).
 ### I18n Code
 
 ```ruby
+require "i18n"
+
 I18n::Backend::Simple.include(I18n::Backend::Gettext)
 I18n.load_path << Dir["*.po"]  # Load all PO file in current directory
 I18n.locale = :pt 
