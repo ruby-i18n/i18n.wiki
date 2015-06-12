@@ -1,4 +1,4 @@
-Gettext is different than the typical I18n usage as it does not require creating aliases (keys) for your translations. 
+Gettext is different than the typical I18n usage as it does not require the creation of aliases (keys) for your translations. 
 
 ## Rails 
 
