@@ -1,6 +1,6 @@
 h1. Ruby i18n gem wiki
 
-Documentation of the following features of i18n gem (most based on "Sven's blog post":http://www.artweb-design.de/2009/7/19/experimental-extensions-in-i18n-pluralization-fallbacks-gettext-cache-and-chain):
+Documentation of the following features of i18n gem (most based on "Sven's blog post":http://svenfuchs.com/2009/7/19/experimental-ruby-i18n-extensions-pluralization-fallbacks-gettext-cache-and-chained-backend):
 
 * extensible I18n [[Backend]]
 * localized [[Pluralizations]]
