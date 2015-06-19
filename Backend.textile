@@ -1,10 +1,10 @@
-(copypasta from "Sven's blog post":http://www.artweb-design.de/2009/7/19/experimental-extensions-in-i18n-pluralization-fallbacks-gettext-cache-and-chain)
+(copy/paste from "Sven's blog post":http://svenfuchs.com/2009/7/19/experimental-ruby-i18n-extensions-pluralization-fallbacks-gettext-cache-and-chained-backend)
 
 In Ruby what is the most obvious, elegant and maintainable pattern to extend an existing class’ or object’s functionality? No, the answer to that is definitely not in using alias_method_chain. It’s simply including a module to that class. You probably knew that already ;)
 
 We’ve done this with the I18n Simple backend before but one needs to extend the Simple backend first in order to then inject additional modules to the inheritance chain so that these modules’ methods would be able to call super and find the original implementation.
 
-To make this a bit easier I’ve moved the original Simple backend implementation to a new Base backend class and simply extend the (otherwise empty) Simple backend class from it (see here and here). This way you now do not need to extend the Simple backend class yourself but you can directly include your modules into it:
+To make this a bit easier I’ve moved the original Simple backend implementation to a new Base backend class and simply extend the (otherwise empty) Simple backend class from it ("see here":http://github.com/svenfuchs/i18n/blob/fa6a468f28cdd96c83c8c696591e3040af4efec8/lib/i18n/backend/base.rb and "here":http://github.com/svenfuchs/i18n/blob/fa6a468f28cdd96c83c8c696591e3040af4efec8/lib/i18n/backend/simple.rb). This way you now do not need to extend the Simple backend class yourself but you can directly include your modules into it:
 
 bc. module I18n::Backend::Transformers
   def translate(*args)
