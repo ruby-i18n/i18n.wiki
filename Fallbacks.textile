@@ -37,7 +37,7 @@ I18n.translate(:missing_foo, :locale => :de, :default => Proc.new {'Default Foo'
 
 You can skip the fallback and return the default by passing in an empty fallback array
 
-bc. I18n.translate(:foo, :locale => :de, :default => 'Default Foo', :fallback => [])   # => 'Default Foo'
+bc. I18n.translate(:foo, :locale => :de, :default => 'Default Foo', :fallbacks => [])   # => 'Default Foo'
 
 h2. Custom Fallback Rules
 
