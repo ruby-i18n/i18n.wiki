@@ -45,30 +45,13 @@
 
 ## Gems and Plugins
 
-* [Templates localization for Rails 2.2](http://github.com/josevalim/localized_templates "josevalim") (José Valim)
-* [Parse and use the <span class="caps">HTTP</span> Accept Language header](http://github.com/iain/http_accept_language "iain") (Iain Hecker)
-* [Rails helper: Translated labels in forms](http://github.com/iain/i18n_label "iain") (Iain Hecker)
-* [localized_dates: Easy localization of dates and times](http://www.railway.at/articles/2008/08/07/localized-dates-plugin) (Clemens Kofler)
-* [Russian gem](http://github.com/yaroslav/russian) – includes custom backend with context/standalone month names support, lambda-defined pluralization rules, and a couple of Rails hacks as well as Russian-specific methods (Yaroslav Markin)
-* [simple_loc_compat](http://github.com/yar/simple_loc_compat "yar") – compatibility layer to [SimpleLocalization](http://simple-localization.arkanis.de/ "Welcome - Collaboa") (Yar)
-* [i18n_helper](http://github.com/japetheape/i18n_helper "japetheape") – available_locales and set_locale helper (Jaap van der Meer)
-* [Translate routes](http://github.com/raul/translate_routes "raul") – translate URLs, includes url generation helpers (Raul Murciano)
-* [Translate routes](http://github.com/kwi/i18n_routing "kwi") – I18n routing module for Rails 2.3.x and Rails 3 (Guillaume Luccisano)
-* [Routing filter](http://github.com/svenfuchs/routing-filter "svenfuchs") – filter in/output of the routing system (Sven Fuchs)
-* [LocalizedCountrySelect](http://github.com/karmi/localized_country_select "karmi") – localized &lt;select&gt; menu with countries, storing country codes in the database (Karel Minarik)
-* [Rails i18n_helper](http://github.com/iain/i18n_helper "iain") – Makes the default Rails helpers i18n compatible (Iain Hecker)
-* [I18n generators](http://github.com/amatsuda/i18n_generators "amatsuda") – generates scaffold locale files for Rails, model and attribute names (Akira Matsuda)
-* [locales_switch](http://github.com/olkeene/locales_switch "olkeene") – Provide a simple way to add locales switching in your application (Oleg Zhurbiy)
-* [activerecord_i18n_defaults](http://github.com/dcrec1/activerecord_i18n_defaults "dcrec1") – define translations for common attributes used in more that one model (Diego Carrion)
-* [Ruby-Locale](http://www.yotabanana.com/hiki/ruby-locale-rails.html "Ruby-Locale for Ruby on Rails - YotaLab Storage") – Autodetect client locale, l10n routes, action/fragment cache and view templates (Masao Mutoh)
-* [later_dude](http://github.com/clemens/later_dude) – Simple calendar helper with i18n support (Clemens Kofler)
-* [rails-i18n-translation-inheritance-helper](http://github.com/kipcole9/rails-i18n-translation-inheritance-helper "kipcole9") – locale inheritance/fallback to more general locales for missing translations (Kip Cole)
-* [Translator](http://github.com/graysky/translator "graysky") – easy-to-use key conventions, catch missing keys in tests, simple locale fallbacks (Mike Champion)
-* [Store translations in <span class="caps">YAML</span> files](http://github.com/iain/i18n_yaml "iain") (Iain Hecker) (deprecated)
-* [delocalize: Convert localized data (numbers, dates, times) into regular Ruby objects](http://www.railway.at/articles/2009/05/03/new-plugin-delocalize) (Clemens Kofler)
-* [delocalize](http://github.com/clemens/delocalize) – Convert localized data (numbers, dates, times) into regular Ruby objects (Clemens Kofler)
-* [localized_scaffold](http://github.com/ulbrich/localized_scaffold) scaffolding generator that produces localized views and controller flashes (Jan Ulbrich)
-* [click-to-globalize](http://github.com/jodosha/click-to-globalize) – inplace editing of translations (Luca Guidi)
+* [Parse and use the <span class="caps">HTTP</span> Accept Language header](https://github.com/iain/http_accept_language "iain") (Iain Hecker)
+* [Russian gem](https://github.com/yaroslav/russian) – includes custom backend with context/standalone month names support, lambda-defined pluralization rules, and a couple of Rails hacks as well as Russian-specific methods (Yaroslav Markin)
+* [Routing filter](https://github.com/svenfuchs/routing-filter "svenfuchs") – filter in/output of the routing system (Sven Fuchs)
+* [LocalizedCountrySelect](https://github.com/mlitwiniuk/localized_country_select "mlitwiniuk") – localized &lt;select&gt; menu with countries, storing country codes in the database
+* [I18n generators](https://github.com/amatsuda/i18n_generators "amatsuda") – generates scaffold locale files for Rails, model and attribute names (Akira Matsuda)
+* [delocalize: Convert localized data (numbers, dates, times) into regular Ruby objects](https://www.railway.at/articles/2009/05/03/new-plugin-delocalize) (Clemens Kofler)
+* [delocalize](https://github.com/clemens/delocalize) – Convert localized data (numbers, dates, times) into regular Ruby objects (Clemens Kofler)
 
 ## Model translations &amp; tools
 
