@@ -19,8 +19,6 @@
 
 * [Rails Guide: Rails Internationalization (I18n) <span class="caps">API</span>](http://guides.rubyonrails.org/i18n.html "Rails Internationalization (I18n) API")
 * [Rdoc <span class="caps">API</span> docs](http://rdoc.info/projects/svenfuchs/i18n "rdoc.info :: i18n")
-* [The Ruby on Rails I18n core api](http://www.artweb-design.de/2008/7/18/the-ruby-on-rails-i18n-core-api "The Ruby on Rails I18n core api - artweb design") Initial blog article (Sven Fuchs)
-* [Translations available in Rails](http://ruby-i18n.org/wiki/translations-available-in-ruby-on-rails) (Iain Hecker)
 * [Railscast on Rails 2.2 I18n](http://railscasts.com/episodes/138-i18n "Railscasts - I18n"), great screencast by Ryan Bates
 
 ## Howtos &amp; Tips
