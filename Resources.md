@@ -80,17 +80,11 @@
 
 ## Model translations &amp; tools
 
-* [Globalize2](http://github.com/joshmh/globalize2) – the next incarnation of Globalize (Joshua Harvey)
-* [TranslatableColumns](http://github.com/iain/translatable_columns) – have multiple languages of the same attribute in a model (Iain Hecker)
-* [localized_record](http://github.com/glennpow/localized_record) – allows records to have localized attributes without any modifications to the database (Glenn Powell)
-* [model_translations](http://github.com/janne/model_translations) – Minimal implementation of Globalize2 style model translations (Jan Andersson)
-* [globalize2_versioning](http://github.com/joshmh/globalize2_versioning) – acts_as_versioned style versioning for Globalize2 (Joshua Harvey)
-* [i18n_multi_locales_validations](http://github.com/ZenCocoon/i18n_multi_locales_validations) – multi-locales attributes validations to validates attributes from Globalize2 translations models (Sébastien Grosjean)
-* [Globalize2 Demo App](http://github.com/svenfuchs/globalize2-demo) – demo application for Globalize2 (Sven Fuchs)
-* [migrate_from_globalize1](http://gist.github.com/120867) – migrate model translations from Globalize1 to Globalize2 (Tomasz Stachewicz)
-* [easy_globalize2_accessors](http://github.com/astropanic/easy_globalize2_accessors) – easily access (read and write) globalize2-translated fields (astropanic, Tomasz Stachewicz)
-* [globalize2-easy-translate](http://github.com/bsamman/globalize2-easy-translate) – adds methods to easily access or set translated attributes to your model (bsamman)
-* [batch_translations](http://github.com/alvarezrilla/batch_translations) – allow saving multiple Globalize2 translations in the same request (Jose Alvarez Rilla)
+* [Globalize](https://github.com/globalize/globalize) – store translations on model translation tables
+* [Mobility](https://github.com/shioyama/mobility) – pluggable translation framework supporting translatable columns, translation tables and hstore/jsonb (Chris Salzberg)
+* [Traco](https://github.com/barsoom/traco) – translatable columns for Ruby on Rails, stored in the model table itself (Barsoom)
+* [json_translate](https://github.com/cfabianski/json_translate) – use PostgreSQL's json/jsonb datatype to store translations, instead of separate translation tables (Cédric Fabianski)
+* [hstore_translate](https://github.com/cfabianski/hstore_translate) – use PostgreSQL's hstore datatype to store translations, instead of separate translation tables (Cédric Fabianski)
 
 ## GetText related
 
