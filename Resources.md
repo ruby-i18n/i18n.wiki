@@ -36,11 +36,6 @@
 * [Model translations](http://ruby-i18n.org/wiki/model-translations)
 * [i18n url based breadcrumbs](http://www.icoretech.org/2008/09/13/i18n-url-based-breadcrumbs-in-rails "i18n url based breadcrumbs in rails") (Claudio Poli)
 
-## Other articles
-
-* [History and motivation of the Rails I18n project](http://www.artweb-design.de/2008/7/18/finally-ruby-on-rails-gets-internationalized "Finally. Ruby on Rails gets internationalized - artweb design") (Sven Fuchs)
-* [The Future of I18n in Ruby on Rails](http://www.artweb-design.de/2008/9/6/the-future-of-i18n-in-ruby-on-rails-railsconf-europe-2008 "The Future of I18n in Ruby on Rails - RailsConf Europe 2008 - artweb design") – talk at RailsConf Europe 2008 (Sven Fuchs)
-
 ## Demos
 
 * [Demo application](http://github.com/clemens/i18n_demo_app/tree/master) (Clemens Kofler)
