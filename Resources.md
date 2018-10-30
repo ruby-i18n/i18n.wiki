@@ -2,7 +2,6 @@
 
 * [I18n](http://github.com/svenfuchs/i18n) – Internationalization library for Ruby
 * [I18n on RubyGems](https://rubygems.org/gems/i18n)
-* [Mailinglist](http://groups.google.com/group/rails-i18n)
 
 ## R18n
 
