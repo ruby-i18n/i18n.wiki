@@ -53,9 +53,6 @@
 ## GetText related
 
 * [gettext_activerecord](http://github.com/mutoh/gettext_activerecord "mutoh") – ActiveRecord (&gt;= 2.2) localization using Ruby-GetText (Masao Mutoh)
-* [Ruby-GetText-Package Howto](http://www.yotabanana.com/hiki/ruby-gettext-howto.html) (Masao Mutoh)
-* [Ruby-GetText for Ruby on Rails Docs](http://www.yotabanana.com/hiki/ruby-gettext-rails.html) (Masao Mutoh)
-* [Howto: Migrate rails-2.1.x (gettext-1.93.0) to rails-2.3.2 (gettext-2.0.0)](http://www.yotabanana.com/hiki/ruby-gettext-rails-migration.html) (Masao Mutoh)
 * [gettext_test_log](http://github.com/grosser/gettext_test_log "grosser") – logs translations during tests so that dynamic translations can be found through Gettext (Michael Grosser)
 * [gettext_i18n_rails_example](http://github.com/grosser/gettext_i18n_rails_example "grosser") – fast_gettext example application with gettext_i18n_rails and gettext_test_log (Michael Grosser)
 
