@@ -28,8 +28,12 @@
 * [Clemens’ demo application, made fully i18n, includes English, Brazilian Portuguese (from Akita), Japanese and Czech.](http://github.com/tokumine/i18n_demo_app/tree/master) Support for other languages. (Simon Tokumine)
 * [Micro demo application, includes Czech translations](http://github.com/karmi/rails_i18n_demo_app/tree/master) (Karel Minarik)
 
+## Howtos
+* [Beyond YML Files - dynamic translations](https://collectiveidea.com/blog/archives/2016/05/31/beyond-yml-files-dynamic-translations)
+
 ## Gems and Plugins
 
+* [I18n ActiveRecord](https://github.com/svenfuchs/i18n-active_record "svenfuchs") – store I18n translations in the database
 * [Parse and use the <span class="caps">HTTP</span> Accept Language header](https://github.com/iain/http_accept_language "iain") (Iain Hecker)
 * [Russian gem](https://github.com/yaroslav/russian) – includes custom backend with context/standalone month names support, lambda-defined pluralization rules, and a couple of Rails hacks as well as Russian-specific methods (Yaroslav Markin)
 * [Routing filter](https://github.com/svenfuchs/routing-filter "svenfuchs") – filter in/output of the routing system (Sven Fuchs)
