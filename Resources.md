@@ -21,21 +21,6 @@
 * [Rdoc <span class="caps">API</span> docs](http://rdoc.info/projects/svenfuchs/i18n "rdoc.info :: i18n")
 * [Railscast on Rails 2.2 I18n](http://railscasts.com/episodes/138-i18n "Railscasts - I18n"), great screencast by Ryan Bates
 
-## Howtos &amp; Tips
-
-* How to do [Simple Localization in Rails 2.2](http://almosteffortless.com/2008/07/21/simple-localization-in-rails-22/ "Simple Localization in Rails 2.2 - almost effortless") (Trevor Turk)
-* [Localizing Rails (with demo application)](http://www.railway.at/articles/2008/08/10/localizing-rails) (Clemens Kofler)
-* [Rocking your application with Rails 2.2 i18n support](http://www.diegocarrion.com/2008/10/24/rocking-your-application-with-rails-22-i18n-support/ "Rocking your application with Rails 2.2 i18n support | Diego Carrion") (Diego Carrion)
-* [Translating ActiveRecord](http://iain.nl/2008/09/translating-activerecord/) (Iain Hecker)
-* [Plugin in_place_edit agora com suporte a i18n](http://www.mouseoverstudio.com/blog/?p=114 "Plugin in_place_edit agora com suporte a i18n") (Diego Carrion, Portuguese)
-* [Formatando datas no Rails, agora com suporte a i18n](http://www.mouseoverstudio.com/blog/?p=112 "Formatando datas no Rails, agora com suporte a i18n") (Diego Carrion, Portuguese)
-* [I18n on Rails =&gt; mudanças no helper date_select](http://www.mouseoverstudio.com/blog/?p=106 "I18n on Rails =&gt; mudanças no helper date_select") (Diego Carrion, Portuguese)
-* [Rocking mit i18n em Rails en 3 pasos](http://www.mouseoverstudio.com/blog/?p=105 "Rocking mit i18n em Rails en 3 pasos") (Diego Carrion, Portuguese)
-* [Catucando no i18n do rails](http://www.minerama.net/2008/8/8/rails-i18n-catucando "Catucando no i18n do rails") (João Paulo Lins, Portuguese)
-* [Gibberish-style Syntax sugar](http://groups.google.com/group/rails-i18n/msg/3387b84f8589b7b1) (Pietro Ferrari)
-* [Model translations](http://ruby-i18n.org/wiki/model-translations)
-* [i18n url based breadcrumbs](http://www.icoretech.org/2008/09/13/i18n-url-based-breadcrumbs-in-rails "i18n url based breadcrumbs in rails") (Claudio Poli)
-
 ## Demos
 
 * [Demo application](http://github.com/clemens/i18n_demo_app/tree/master) (Clemens Kofler)
