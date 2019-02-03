@@ -1,6 +1,6 @@
 ## I18n
 
-* [I18n](http://github.com/svenfuchs/i18n) – Internationalization library for Ruby
+* [I18n](http://github.com/ruby-i18n/i18n) – Internationalization library for Ruby
 * [I18n on RubyGems](https://rubygems.org/gems/i18n)
 
 ## R18n
