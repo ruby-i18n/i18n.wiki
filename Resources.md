@@ -72,7 +72,7 @@
 
 ## Services
 
-* [99translations](http://99translations.com/ "99translations") – hosted webservice for sharing and maintaining translations
+* [translation.io](https://translation.io/rails) – hosted webservice for sharing and maintaining translations
 
 ## Other resources
 
