@@ -4,7 +4,7 @@ Another feature that was requested quite often, too, is Locale fallbacks. Simple
 
 There were proposals for a minimal fallback functionality that just checks the default locale’s translations if a translation is not available for the current locale. Globalize2 on the other hand ships with a quite powerful Locale fallbacks implementation that also enforces RFC 4646/47 standard compliant locale (language) tags.
 
-I’ve discussed this with Joshua and we’ve decided to extract a simplified version from Globalize2’s fallbacks that makes the RFC 4646 standard compliance an optional feature but still allows enough flexibility to define arbitrary fallback rules if you need them. If you don’t define anything it will just use the default locale as a single fallback locale.
+I’ve discussed this with Joshua and we’ve decided to extract a simplified version from Globalize2’s fallbacks that makes the RFC 4646 standard compliance an optional feature but still allows enough flexibility to define arbitrary fallback rules if you need them.
 
 Again enabling Locale fallbacks is just a matter of including the module to any compatible backend:
 
@@ -46,12 +46,6 @@ You can add custom fallback rules to the I18n.fallbacks instance like this:
 bc. # use Spanish translations if Catalan translations are missing:
 I18n.fallbacks.map(:ca => :"es-ES")
 I18n.fallbacks[:ca] # => [:ca, :"es-ES", :es, :en]
-
-If you do not add any custom fallback rules it will just use the default locale and the default locales fallbacks:
-
-bc. # using :"en-US" as a default locale:
-I18n.default_locale = :"en-US" 
-I18n.fallbacks[:ca] # => [:ca, :"en-US", :en]
 
 h2. RFC 4646 standard compliance
 
