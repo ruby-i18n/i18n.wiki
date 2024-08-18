@@ -18,7 +18,7 @@
 ## Docs, Tutorials and Guides
 
 * [Rails Guide: Rails Internationalization (I18n) <span class="caps">API</span>](http://guides.rubyonrails.org/i18n.html "Rails Internationalization (I18n) API")
-* [Rdoc <span class="caps">API</span> docs](http://rdoc.info/projects/ruby-i18n/i18n "rdoc.info :: i18n")
+* [Rdoc <span class="caps">API</span> docs](https://rubydoc.info/github/ruby-i18n/i18n "rubydoc.info :: i18n")
 * [Railscast on Rails 2.2 I18n](http://railscasts.com/episodes/138-i18n "Railscasts - I18n"), great screencast by Ryan Bates
 
 ## Demos
